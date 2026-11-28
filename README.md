@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # citation-round-logger
 
@@ -21,6 +21,8 @@ report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -143,6 +145,24 @@ This is the open format of the "citation round" method used internally
 to measure AI recommendations at
 [lucasferrazseo.com](https://lucasferrazseo.com), with no client data,
 only the structure of the record.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Como calcular share of voice em IA por superfície](https://lucasferraz.com/blog/share-of-voice-em-ia/) (article on lucasferraz.com): formula, denominator, sample and confidence interval to measure share of voice in AI by surface.
+- [O que é placar de citação?](https://lucasferrazseo.com/glossario/placar-de-citacao/) (glossary entry, Lucas Ferraz SEO): how the score counts in how many of 12 AI answers a business is recommended, and how it differs from share of citation.
+- [O que é Método Rodada de Citação?](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (glossary entry, Lucas Ferraz SEO): the GEO method that measures in rounds whether AI cites a business, and its steps.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Open, reproducible protocol to measure brand citation and recommendation across AI search surfaces.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): GA4 report of sessions and conversions from AI assistants, by real referrer.
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI that flags what keeps a passage from being cited by AI search.
+- [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python): Ready-to-use Python scripts to send a prompt to 13 AI APIs and get the reply.
+- [ab-test-significance](https://github.com/LucasFerrazSEO/ab-test-significance): CLI that tells whether an A/B test result is statistically significant with small samples.
 
 ## Contributing
 

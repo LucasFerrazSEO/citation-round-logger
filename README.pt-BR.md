@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # citation-round-logger
 
@@ -20,6 +20,8 @@ localmente e guarda as rodadas em um arquivo JSON local.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -142,6 +144,24 @@ relatório vai contar como entidades diferentes.
 Formato aberto do método de "rodada de citação" usado internamente para
 medir recomendação por IA em [lucasferrazseo.com](https://lucasferrazseo.com),
 sem nenhum dado de cliente, só a estrutura do registro.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Como calcular share of voice em IA por superfície](https://lucasferraz.com/blog/share-of-voice-em-ia/) (artigo no lucasferraz.com): fórmula, denominador, amostra e intervalo de confiança para medir share of voice em IA por superfície.
+- [O que é placar de citação?](https://lucasferrazseo.com/glossario/placar-de-citacao/) (verbete do glossário da Lucas Ferraz SEO): como o placar conta em quantas de 12 respostas de IA a empresa é recomendada, e a diferença para o share of citation.
+- [O que é Método Rodada de Citação?](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (verbete do glossário da Lucas Ferraz SEO): o método de GEO que mede em rodadas se a IA cita a empresa, e as etapas.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Protocolo aberto e reproduzível para medir citação e recomendação de marca nas superfícies de busca com IA.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI que aponta o que impede um trecho de ser citado pela busca com IA.
+- [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python): Scripts Python prontos para enviar um prompt a 13 APIs de IA e receber a resposta.
+- [ab-test-significance](https://github.com/LucasFerrazSEO/ab-test-significance): CLI que diz se o resultado de um teste A/B é estatisticamente significativo com amostras pequenas.
 
 ## Como contribuir
 
