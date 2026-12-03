@@ -14,8 +14,28 @@ JSON local. La herramienta imprime su informe en portugués de Brasil.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Registro de rondas de citación en IA y share of voice en línea de comandos |
+| Para quién es | Quienes miden qué marcas recomiendan los asistentes de IA, con un registro separado por proyecto o cliente |
+| Problema que resuelve | Mantener un registro estructurado de lo que cada asistente de IA recomendó a lo largo de las rondas, en lugar de una hoja de cálculo suelta |
+| Qué incluye | Registro manual de la ronda (IA, prompt, marcas, posición o ausencia), share of voice por marca y por IA, posición media, informe filtrado por IA, archivo de rondas separado por proyecto |
+| Entrada | Rondas registradas a mano en la línea de comandos después de ejecutar el prompt en cada IA |
+| Salida | Archivo JSON local de rondas, informe en la terminal con share of voice y posición media |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, no consulta ninguna IA y no envía datos a ningún servidor |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | ChatGPT, Claude, Gemini, Perplexity |
+| Limitaciones | El registro es manual, y las variaciones de escritura de la marca entre rondas no se normalizan |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)

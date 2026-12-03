@@ -14,8 +14,28 @@ report in Brazilian Portuguese.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line logger for AI citation rounds and share of voice |
+| Who it is for | People who measure which brands AI assistants recommend, with a separate record per project or client |
+| Problem it solves | Keeping a structured record of what each AI assistant recommended across rounds, instead of a loose spreadsheet |
+| What it includes | Manual round logging (AI, prompt, brands, position or absence), share of voice per brand and per AI, average position, report filtered by AI, separate rounds file per project |
+| Input | Rounds logged by hand on the command line after running the prompt in each AI |
+| Output | Local JSON rounds file, terminal report with share of voice and average position |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, it does not query any AI and sends no data to any server |
+| Report language | Brazilian Portuguese |
+| Related surfaces | ChatGPT, Claude, Gemini, Perplexity |
+| Limitations | Logging is manual, and brand spelling variations across rounds are not normalized |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [Requirements](#requirements)
 - [Installation](#installation)

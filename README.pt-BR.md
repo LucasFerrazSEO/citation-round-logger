@@ -13,8 +13,28 @@ localmente e guarda as rodadas em um arquivo JSON local.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Registro de rodadas de citação em IA e share of voice em linha de comando |
+| Para quem é | Quem mede quais marcas os assistentes de IA recomendam, com registro separado por projeto ou cliente |
+| Problema que resolve | Manter um registro estruturado do que cada assistente de IA recomendou ao longo das rodadas, em vez de uma planilha solta |
+| O que inclui | Registro manual da rodada (IA, prompt, marcas, posição ou ausência), share of voice por marca e por IA, posição média, relatório filtrado por IA, arquivo de rodadas separado por projeto |
+| Entrada | Rodadas registradas à mão na linha de comando depois de rodar o prompt em cada IA |
+| Saída | Arquivo JSON local de rodadas, relatório no terminal com share of voice e posição média |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, não consulta nenhuma IA e não envia dado a servidor |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | ChatGPT, Claude, Gemini, Perplexity |
+| Limitações | O registro é manual, e variações de grafia da marca entre rodadas não são normalizadas |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)
