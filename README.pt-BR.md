@@ -11,6 +11,8 @@ cada marca do seu conjunto de comparação apareceu na resposta e em que
 posição, e depois calcular o share of voice por marca e por IA. Roda
 localmente e guarda as rodadas em um arquivo JSON local.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

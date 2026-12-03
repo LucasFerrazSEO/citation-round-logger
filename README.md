@@ -12,6 +12,8 @@ position, and then calculate share of voice per brand and per AI. It runs
 locally and stores the rounds in a local JSON file. The tool prints its
 report in Brazilian Portuguese.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)

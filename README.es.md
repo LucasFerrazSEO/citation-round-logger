@@ -12,6 +12,8 @@ en la respuesta y en qué posición, y luego calculas el share of voice por
 marca y por IA. Se ejecuta localmente y guarda las rondas en un archivo
 JSON local. La herramienta imprime su informe en portugués de Brasil.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)
